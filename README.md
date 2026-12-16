@@ -3,7 +3,7 @@
 <p>An interactive Power BI dashboard analyzing Indian Premier League (IPL) historical data across seasons, teams, venues, and individual players.</p>
 
 <h3>Dashboard Preview</h3>
-<img src="IPL_Dashboard.jpg" alt="DashBoard" width="500">
+<img src="IPL_Dashboard.jpg" alt="DashBoard" width="2500">
 
 <h3>Dashboard Features</h3>
 <ul>
