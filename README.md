@@ -1,4 +1,4 @@
-IPL Analysis (Power BI)
+<h1 align="center">IPL Analysis (Power BI)</h1>
 
 An interactive Power BI dashboard analyzing Indian Premier League (IPL) historical data across seasons, teams, venues, and individual players.
 
@@ -25,5 +25,3 @@ How to Run
 
 1. Download the .pbix file from this repository.
 2. Open it in Power BI Desktop and use the dropdown slicers to explore different seasons and players
-##
-<img src="IPL_Dashboard.jpg" alt="DashBoard" width="500">
